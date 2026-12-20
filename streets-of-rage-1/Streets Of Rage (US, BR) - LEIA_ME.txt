@@ -29,9 +29,10 @@ OBS.: a trapaca original (P2 segura DIREITA+B+C+A enquanto o P1
 escolhe OPTIONS) continua, mas NAO permite salvar.
 
 COMO APLICAR
-Aplique o IPS na ROM original com o Lunar IPS (ou similar):
-  SoR_SaveData_Rev1.ips -> "MK 00001019-01" (World, Rev A)
-  SoR_SaveData_Rev0.ips -> "MK 00001019-00" (Rev 0)
+Aplique o IPS na ROM original com o Aplicador de IPS (pasta "ferramentas"
+do repositório), o Lunar IPS ou similar:
+  "Streets Of Rage (US, BR) - SRAM (Rev1).ips" -> "MK 00001019-01" (World, Rev A)
+  "Streets Of Rage (US, BR) - SRAM (Rev0).ips" -> "MK 00001019-00" (Rev 0)
 Guarde o .srm / .SaveRAM junto da ROM (faca backup ao trocar de versao).
 
 CREDITOS

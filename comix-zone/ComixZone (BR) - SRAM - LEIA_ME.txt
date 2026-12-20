@@ -26,9 +26,9 @@ RECURSOS
 
 COMO USAR
 1. Use a ROM original do Comix Zone (BR), CRC32: CB152165.
-2. Aplique o patch IPS (ComixZone_BR_Save_v0.9.6.ips) com qualquer
-   programa de IPS, ou use o aplicar_patch.py / Aplicar_Patch_ComixZone.html
-   incluídos, que ja conferem a ROM e o resultado.
+2. Aplique o patch IPS ("ComixZone (BR) - SRAM.ips") com qualquer
+   programa de IPS, como o Aplicador de IPS da pasta "ferramentas" do
+   repositório.
 3. Resultado esperado: CRC32 46D86F03.
 4. Jogue em um emulador com suporte a SRAM (BizHawk, BlastEm, Genesis
    Plus GX etc.) ou em flashcart.

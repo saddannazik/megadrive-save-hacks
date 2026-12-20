@@ -17,11 +17,9 @@ ROM NECESSARIA
 - CRC32 da ROM .bin: 1E9A2E0D
 
 COMO APLICAR
-- Programinha (precisa do Python 3): arraste a ROM (.bin ou .smd)
-  em cima do Sonic2_Patcher.py. Será criado o arquivo
-  "<nome da ROM>_Save_v2.0.bin" ao lado da original.
-- Ou aplique o Sonic2_Save_v2.0.ips (Lunar IPS / Floating IPS)
-  numa ROM .bin limpa. O IPS não funciona direto em .smd.
+- Aplique o arquivo "Sonic The Hedgehog 2 (US, BR) - SRAM.ips"
+  (Aplicador de IPS da pasta "ferramentas" do repositório, Lunar IPS ou
+  Floating IPS) numa ROM .bin limpa. O IPS não funciona direto em .smd.
 - Sempre aplique na ROM limpa, nunca em uma versão já patcheada.
 
 CONTROLES DA TELA SAVE DATA

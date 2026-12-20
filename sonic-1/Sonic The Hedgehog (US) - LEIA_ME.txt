@@ -23,11 +23,10 @@ REQUISITOS
 
 COMO APLICAR
 ------------
-Opção 1 (recomendada): aplique o arquivo Sonic1_Save_v0.12.ips na sua ROM
-Rev 01 original usando Lunar IPS ou Floating IPS.
- 
-Opção 2: use diretamente o Sonic1_Save_v0.12.bin, que já vem com o patch.
- 
+Aplique o arquivo "Sonic The Hedgehog (US) - SRAM.ips" na sua ROM Rev 01
+original, usando o Aplicador de IPS (da pasta "ferramentas" do repositório),
+o Lunar IPS ou o Floating IPS.
+
 A ROM original não é distribuída junto com este hack.
 
 

@@ -21,9 +21,9 @@ COMO USAR
 COMO APLICAR
 ------------
 1. Use a ROM original do Aladdin (Mega Drive, 2 MB).
-2. Aplique o arquivo .ips na ROM com um aplicador de IPS
-   (Lunar IPS, Floating IPS, etc.).
-   Ou use direto o arquivo .bin já pronto: Aladdin_Save_v0.9.17.bin
+2. Aplique o arquivo "Aladdin (US, BR) - SRAM.ips" na ROM com um aplicador
+   de IPS (o Aplicador de IPS da pasta "ferramentas" do repositório,
+   Lunar IPS, Floating IPS, etc.).
 3. Abra a ROM no emulador. Testado em BizHawk, PicoDrive e BlastEm.
 4. O emulador precisa ter a SRAM (save de bateria) habilitada.
    Os emuladores acima fazem isso por padrão.
