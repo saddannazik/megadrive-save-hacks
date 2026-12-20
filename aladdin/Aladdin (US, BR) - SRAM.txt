@@ -1,0 +1,116 @@
+=====================================================================
+ DISNEY'S ALADDIN (Mega Drive) - SAVE + PT-BR
+ Versão 1.0
+=====================================================================
+
+SOBRE
+-----
+ROM hack do Disney's Aladdin (Mega Drive, ROM de 2 MB) que adiciona:
+
+  * Sistema de save (grava na SRAM, uma vaga)
+  * CONTINUE no menu do título
+  * Opção de idioma EUA / PT-BR nas OPTIONS
+  * Tradução completa para português do Brasil
+  * Seleção de fases depois de zerar o jogo
+  * Aviso ao iniciar novo jogo quando já existe save
+  * Trapaças de pular fase bloqueadas (liberadas por um código secreto)
+
+
+COMO USAR
+------------
+COMO APLICAR
+------------
+1. Use a ROM original do Aladdin (Mega Drive, 2 MB).
+2. Aplique o arquivo .ips na ROM com um aplicador de IPS
+   (Lunar IPS, Floating IPS, etc.).
+   Ou use direto o arquivo .bin já pronto: Aladdin_Save_v0.9.17.bin
+3. Abra a ROM no emulador. Testado em BizHawk, PicoDrive e BlastEm.
+4. O emulador precisa ter a SRAM (save de bateria) habilitada.
+   Os emuladores acima fazem isso por padrão.
+
+COMO O SAVE FUNCIONA
+--------------------
+* O jogo salva automaticamente no início de cada fase.
+* São gravados: fase, vidas, maçãs, gemas, pontuação, fichas do Abu
+  e fichas do Gênio.
+* No menu do título, CONTINUE carrega o save e mostra uma tela com
+  o resumo do progresso (cenário da loja, ícones, fichas do Abu,
+  contador do Gênio) e a próxima fase.
+* Sem save, CONTINUE aparece apagado.
+* Na tela de CONTINUE, depois de zerar o jogo: aperte DIREITA para
+  ir ao seletor de fase, CIMA/BAIXO escolhem a fase, ESQUERDA volta
+  e START começa a fase escolhida.
+
+
+NOVO JOGO COM SAVE EXISTENTE
+----------------------------
+Se já existe um save e você escolhe iniciar um novo jogo, aparece o
+aviso de que o progresso salvo será perdido.
+  * ESQUERDA/DIREITA move o cursor entre NÃO (NO) e SIM (YES)
+  * A, C ou START confirma
+  * B equivale a NÃO
+O cursor começa em NÃO.
+
+
+IDIOMA
+------
+Em OPTIONS há a linha LANGUAGE (EUA / PT-BR). A escolha fica gravada
+na SRAM. Em PT-BR são traduzidos menus, nomes das fases, textos da
+história, títulos grandes e "Level Completo".
+
+
+TRAPAÇAS
+--------
+O ABBA,ABBA (pular de fase) e o menu secreto do jogo
+(em OPTIONS: A, C, A, C, A, C, A, C, B, B, B, B) ficam BLOQUEADOS.
+Ao tentar, toca a risada do Jafar e nada acontece.
+
+Para liberá-los, faça o CÓDIGO DEV MASTER no menu OPTIONS:
+
+    B, A, B, A, C, A, CIMA, BAIXO, ESQUERDA, DIREITA,
+    e por fim A + B + C + START juntos
+
+Um som confirma que deu certo. Depois disso:
+  * Pause o jogo e faça o ABBA,ABBA normalmente para pular de fase.
+  * O menu secreto também volta a funcionar.
+
+Observações:
+  * O dev master vale só até desligar o console/emulador. É preciso
+    refazer o código toda vez que ligar o jogo.
+  * Se o menu secreto for aberto, NADA é salvo até desligar o jogo
+    (o save existente fica intacto).
+
+
+FICHA TÉCNICA
+-------------
+  * Código 68000 novo gravado em área livre da ROM (0x6A00 a 0x10000).
+  * Save na SRAM, byte a cada 2 endereços a partir de 0x200001.
+  * Idioma: magia 0x4C + valor 0/1 na SRAM.
+
+
+CRÉDITOS
+--------
+  * Jogo original: Disney / Virgin Games / Sega.
+  * Tradução da história e das mensagens: base do patch de fãs da
+    NMega, adaptada para este hack.
+  * Menus, nomes de fase, fontes com acentos, telas e sistema de
+    save: este projeto. (Saddan_Nazik & Claude)
+
+
+PROBLEMAS CONHECIDOS
+--------------------
+  * Os créditos finais ainda têm 7 linhas em inglês e sem acentos.
+  * Alguns detalhes só foram testados em simulador (não em todos os
+    emuladores): se algo travar ou aparecer estranho, avise com o
+    emulador usado e, se possível, um save state.
+
+=====================================================================
+Créditos:
+
+- Saddan_Nazik: ideia, design das telas, testes e distribuicao.
+- Claude (Anthropic): programacao em assembly 68000 e ferramentas.
+  * Jogo original: Disney / Virgin Games / Sega.
+  * Tradução da história e das mensagens: base do patch de fãs da
+    NMega, adaptada para este hack.
+  * Menus, nomes de fase, fontes com acentos, telas e sistema de
+    save: este projeto.

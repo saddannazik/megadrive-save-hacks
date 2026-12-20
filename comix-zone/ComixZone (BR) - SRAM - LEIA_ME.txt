@@ -1,0 +1,56 @@
+COMIX ZONE (BR) - SAVE EDITION
+Versao 0.9.6 | Mega Drive / Genesis
+
+DESCRICAO
+Hack para o Comix Zone (versão BR) que adiciona sistema de save,
+menu de opções traduzido e ajudas opcionais para quem quer jogar
+com mais folga.
+
+RECURSOS
+- Save automático ao concluir cada fase (gravado na SRAM da ROM).
+- Menu inicial com INICIAR e CONTINUAR.
+- CONTINUAR restaura a fase, os itens e o tempo de jogo, com tela de
+  confirmação antes de carregar.
+- Menu OPCOES em português: Controles, Jukebox, HP Extra, Vida Extra
+  e Sair.
+- HP EXTRA (LIGADO/DESLIGADO): uma segunda barra de vida. Ao zerar a
+  primeira, o Sketch continua com a barra extra (amarela).
+- VIDA EXTRA (LIGADO/DESLIGADO): uma chance extra por fase.
+  Se o Sketch morrer por dano, revive no mesmo lugar com a vida cheia.
+  Se cair em um buraco ou armadilha, a fase recomeça do inicio,
+  sem mostrar a tela de game over. Sem chances sobrando, o game over
+  acontece normalmente.
+- As opções extras sao gravadas junto com o save, podendo ser ligadas
+  ou desligadas a qualquer momento pelo menu.
+- Créditos do hack na tela de opções.
+
+COMO USAR
+1. Use a ROM original do Comix Zone (BR), CRC32: CB152165.
+2. Aplique o patch IPS (ComixZone_BR_Save_v0.9.6.ips) com qualquer
+   programa de IPS, ou use o aplicar_patch.py / Aplicar_Patch_ComixZone.html
+   incluídos, que ja conferem a ROM e o resultado.
+3. Resultado esperado: CRC32 46D86F03.
+4. Jogue em um emulador com suporte a SRAM (BizHawk, BlastEm, Genesis
+   Plus GX etc.) ou em flashcart.
+
+OBSERVACOES
+- A ROM continua com 2 MB. O save fica na SRAM, em 0x200000.
+- Ao testar, não use save state de versões antigas do patch: o estado
+  guardado pode misturar dados e causar comportamento errado. Use o
+  save normal do jogo (SRAM).
+- Nao aplique o patch em ROM ja modificada.
+
+
+TRAPAÇAS:
+
+Sem o código, a VIDA EXTRA dá 1 chance por fase.
+Para ativar a trapaça, abra OPTIONS, entre em VIDA EXTRA e deixe o cursor em LIGADO. Digite ↑ ↑ ↓ ↓ ← → ← → B A e aperte START.
+Se o código for aceito, toca o som de código aceito do jogo e a VIDA EXTRA passa a dar 2 chances por fase.
+A trapaça fica gravada no save e só vale com a VIDA EXTRA ligada.
+Escolher DESLIGADO apaga a trapaça. Para ter as 2 chances de novo, é preciso repetir o código.
+O código só é lido dentro da página VIDA EXTRA, então não interfere no resto do jogo.
+
+CREDITOS
+Hack e programação do patch: Saddan_Nazik
+Jogo original: Sega Technical Institute / SEGA.
+Este e um projeto de fã, sem fins lucrativos. Não distribui a ROM.

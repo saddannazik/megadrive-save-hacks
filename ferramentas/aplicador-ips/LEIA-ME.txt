@@ -1,0 +1,50 @@
+APLICADOR DE IPS
+Por Saddan_Nazik
+
+Programa simples para aplicar um patch IPS em uma ROM de Mega Drive.
+A sua ROM original NUNCA e alterada. O programa cria um arquivo novo.
+
+
+COMO USAR
+
+1. Abra o "Aplicador de IPS.exe".
+2. Em "Patch IPS", clique em "Escolher..." e selecione o arquivo .ips.
+3. Em "ROM", clique em "Escolher..." e selecione a sua ROM
+   (.bin, .md, .gen ou .smd).
+4. Clique em "Aplicar patch".
+5. Pronto! Uma janela mostra onde o arquivo novo foi salvo.
+
+O arquivo novo fica na mesma pasta da sua ROM, com "(patched)" no nome.
+Exemplo: "Jogo.bin" vira "Jogo (patched).bin".
+Se ja existir um, o programa cria "(patched 2)", "(patched 3)" e assim
+por diante, sem sobrescrever nada.
+
+
+O QUE APARECE NO FINAL
+
+Depois de aplicar, o programa mostra:
+- o tamanho do arquivo novo;
+- o CRC32 e o SHA-1;
+- se o checksum do cabecalho da ROM de Mega Drive confere.
+
+
+IMPORTANTE
+
+- Use a ROM correta para aquele patch (mesmo jogo, mesma regiao e
+  mesmo formato). Se a ROM for diferente da esperada, o jogo pode nao
+  funcionar direito.
+- O programa nao acompanha ROMs nem jogos. Use uma ROM que voce
+  tenha o direito de usar.
+
+
+PROBLEMAS COMUNS
+
+- "Este arquivo nao parece ser um IPS": o arquivo escolhido nao e um
+  patch .ips valido, ou esta corrompido. Baixe de novo.
+- "IPS corrompido" ou "IPS cortado": o download do patch veio
+  incompleto. Baixe de novo.
+- O Windows avisou que o programa e desconhecido: clique em
+  "Mais informacoes" e depois em "Executar assim mesmo".
+
+
+Feito por Saddan_Nazik

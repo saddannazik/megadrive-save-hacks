@@ -1,0 +1,14 @@
+# ROMs e jogos nunca entram neste repositorio
+*.bin
+*.smd
+*.md.rom
+*.gen
+*.32x
+*.sms
+*.zip
+*.7z
+*.rar
+*.srm
+*.SaveRAM
+*.state
+*.sav

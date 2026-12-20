@@ -1,0 +1,41 @@
+=====================================================
+ STREETS OF RAGE (Mega Drive) - SAVE DATA + EN/PT-BR
+ Edicao / Edit . Saddan_Nazik   V.(1.0)
+=====================================================
+
+O QUE E
+ROM hack de Streets of Rage 1 com SAVE de 3 slots (SRAM),
+idioma ENGLISH (US) / PORTUGUES (BR) e ajustes de texto.
+O jogo em si (fases, inimigos, regras) e o original.
+
+RECURSOS
+* Menu SAVE DATA depois do START do titulo: 3 slots com nome
+  (3 letras), personagem, pontuacao, vidas, continues, "S" e fase.
+* Modo 1 ou 2 jogadores (os dois sao salvos).
+* Tela de detalhes (CONTINUAR / VOLTAR) e apagar save com confirmacao.
+* Idioma: OPTIONS > LANGUAGE (o jogo reinicia ao trocar).
+* Musica de selecao de personagem nas telas de save e opcoes.
+
+CODIGO DEV (libera selecao de fase E o save juntos)
+1. Va em ERASE FILE (APAGAR SAVE), na lista dos 3 arquivos.
+2. Com o JOGADOR 2, aperte uma tecla por vez:
+      B, A, B, A, C, A, CIMA, BAIXO, ESQUERDA, DIREITA
+3. Segure A + B + C e aperte START.
+   Tocou o som de fase concluida = ativado.
+* Precisa do controle do Jogador 2 conectado.
+* Errou uma tecla? A sequencia zera, recomece do B.
+
+OBS.: a trapaca original (P2 segura DIREITA+B+C+A enquanto o P1
+escolhe OPTIONS) continua, mas NAO permite salvar.
+
+COMO APLICAR
+Aplique o IPS na ROM original com o Lunar IPS (ou similar):
+  SoR_SaveData_Rev1.ips -> "MK 00001019-01" (World, Rev A)
+  SoR_SaveData_Rev0.ips -> "MK 00001019-00" (Rev 0)
+Guarde o .srm / .SaveRAM junto da ROM (faca backup ao trocar de versao).
+
+CREDITOS
+* Hack, ideias e testes: Saddan_Nazik
+* Programacao assistida por IA: Claude (Anthropic)
+* Base da traducao PT-BR: Evil Darkness / KMIKZ
+* Jogo original: SEGA

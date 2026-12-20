@@ -1,0 +1,48 @@
+==============================================
+  SONIC THE HEDGEHOG 2 - SAVE  (V 2.0)
+  ROM hack para Mega Drive / Genesis
+==============================================
+
+O QUE O PATCH FAZ
+- Salva o jogo ao terminar cada ato (bateria/SRAM).
+- Titulo: 1 PLAYER vira CONTINUE quando existe um jogo salvo.
+- Nova tela SAVE DATA: rejogar fases já liberadas, ver vidas,
+  continues, pontos e esmeraldas, e apagar o save.
+- OPTIONS: nova opção LANGUAGE (ENGLISH / PORTUGUES).
+  O idioma fica gravado e não e apagado junto com o save.
+- Musica "Results" na tela SAVE DATA.
+
+ROM NECESSARIA
+- Sonic the Hedgehog 2 (World) (Rev 01), original, sem modificações.
+- CRC32 da ROM .bin: 1E9A2E0D
+
+COMO APLICAR
+- Programinha (precisa do Python 3): arraste a ROM (.bin ou .smd)
+  em cima do Sonic2_Patcher.py. Será criado o arquivo
+  "<nome da ROM>_Save_v2.0.bin" ao lado da original.
+- Ou aplique o Sonic2_Save_v2.0.ips (Lunar IPS / Floating IPS)
+  numa ROM .bin limpa. O IPS não funciona direto em .smd.
+- Sempre aplique na ROM limpa, nunca em uma versão já patcheada.
+
+CONTROLES DA TELA SAVE DATA
+- Esquerda/Direita: troca a fase (ou alterna APAGAR SAVE / VOLTAR).
+- Cima/Baixo: move entre a moldura e a linha de baixo.
+- START, A ou C: confirma.   B: volta ao titulo.
+- Segurar B ao escolher CONTINUE: começa do zero sem carregar o save.
+
+TRAPACAS (códigos originais do jogo)
+
+Com o Level Select ligado o jogo NAO grava o save.
+
+CODIGO DEV (trapaças com save)
+- No titulo, deixe o cursor em OPTIONS e aperte:
+  B, A, B, A, C, A, Cima, Baixo, Esquerda, Direita,
+  e por fim segure A+B+C e aperte START.
+- Toca a musica de vida extra: código aceito. Agora o Level Select
+  e as outras trapaças gravam o save normalmente.
+- Vale ate desligar o console (o RESET não desliga).
+
+CREDITOS
+- Saddan_Nazik: ideia, design das telas, testes e distribuição.
+- Claude (Anthropic): programação em assembly 68000 e ferramentas.
+- Sonic the Hedgehog 2 (c) 1992 SEGA. Hack de fã, sem fins lucrativos.

@@ -1,0 +1,111 @@
+==========================================================
+ SONIC THE HEDGEHOG 1 - SAVE DATA (v1.0)
+ Hack de ROM para Mega Drive / Genesis
+ Crédito exibido no jogo: SADDAN_NAZIK (V 1.0)
+==========================================================
+
+O QUE É
+-------
+Este hack adiciona ao Sonic 1 um sistema de save de progresso e uma tela
+SAVE DATA, no mesmo estilo do projeto feito para o Sonic 2 (Que eu mesmo fiz).
+Você pode parar de jogar, voltar depois e continuar da fase mais avançada que
+alcançou, ou rejogar qualquer fase já liberada.
+
+
+REQUISITOS
+----------
+- ROM do Sonic the Hedgehog 1, versão REV 01 (512 KB).
+  Em outra versão o patch não funciona e o jogo pode travar.
+- O hack expande a ROM para 2 MB e usa SRAM (bateria) de 8 KB.
+  No emulador, deixe o save em SRAM ativado.
+- Testado no BizHawk (núcleo PicoDrive). Em outros emuladores ou no
+  hardware real o comportamento pode variar.
+
+COMO APLICAR
+------------
+Opção 1 (recomendada): aplique o arquivo Sonic1_Save_v0.12.ips na sua ROM
+Rev 01 original usando Lunar IPS ou Floating IPS.
+ 
+Opção 2: use diretamente o Sonic1_Save_v0.12.bin, que já vem com o patch.
+ 
+A ROM original não é distribuída junto com este hack.
+
+
+
+O QUE O HACK FAZ
+----------------
+MENU DO TÍTULO
+  Na tela de título aparecem duas opções:
+    - START (ou CONTINUE, quando já existe um save)
+    - SAVE DATA
+  Use Cima/Baixo para escolher e START para confirmar.
+
+SAVE AUTOMÁTICO
+  O jogo salva sozinho ao avançar de fase. O save guarda:
+    fase mais avançada, vidas, score, continues e esmeraldas.
+  O save nunca regride: jogar uma fase anterior não apaga o progresso
+  mais avançado já gravado.
+
+TELA SAVE DATA (com save)
+  - Esquerda/Direita: escolhe a fase, entre as já alcançadas.
+    O fundo muda para a vista real do início de cada fase.
+  - A música da abertura dá um fade-out ao entrar e, em seguida, toca a
+    música da fase escolhida. Ao passar o seletor, a música muda.
+  - Aparecem LIVES, SCORE, CONTINUES e as 6 esmeraldas coletadas.
+  - Cima/Baixo: alterna entre a linha da fase e a linha de baixo,
+    com BACK e ERASE SAVE DATA.
+  - A, C ou START: confirma. B: volta ao título.
+  - Para jogar, selecione a fase e confirme.
+
+APAGAR O SAVE
+  Em ERASE SAVE DATA o jogo pergunta se você tem certeza (NO / YES).
+  Esquerda/Direita alterna, START/A/C confirma, B cancela.
+  Para recomeçar do zero, apague o save por aqui.
+
+TELA SAVE DATA (sem save)
+  Mostra "NO SAVE DATA" e um botão BACK.
+
+
+SELEÇÃO DE FASES ORIGINAL
+-------------------------
+O código tradicional do jogo (Cima, Baixo, Esquerda, Direita, A+START)
+continua funcionando, mas quem o usa joga com o SAVE DESLIGADO: nada é
+gravado nessa partida. Isso impede liberar todas as fases do save a partir
+de uma fase avançada. Ao iniciar um jogo normal, o save volta a funcionar.
+
+
+NOTAS TÉCNICAS
+--------------
+- Código novo a partir de $80000 (ROM expandida para 2 MB).
+- Save em SRAM a partir de $200001 (bytes ímpares), com assinatura "S1SV"
+  e checksum próprio. Save inválido ou corrompido é tratado como sem save.
+- Ganchos no título, no fim de cada ato e na tela de fase especial.
+- Checksum da ROM recalculado.
+
+
+HISTÓRICO
+---------
+v0.12  A seleção de fases original limpa o menu do título.
+v0.11  Música na tela SAVE DATA; trava de save na seleção de fases original;
+       remoção do teste antigo B+START; correções de alinhamento.
+v0.10  Cores de fundo por fase.
+v0.9   Fundos com a vista real do início de cada fase.
+v0.8   Correção do score; tela sem save com fundo e botão BACK.
+v0.7   Eggman na tela de apagar; NO/YES centralizados.
+...    Versões anteriores: menu do título, tela SAVE DATA e save básico.
+
+CÓDIGO DEV:
+------------------------
+Dentro da tela SAVE DATA, com ou sem save gravado:
+
+Cima, Cima, Baixo, Baixo, Esquerda, Esquerda, Direita, Direita, depois A+B+C (segure os três) e START.
+Isso permite salvar o jogo utilizando o código de fases.
+
+CRÉDITOS
+--------
+- Hack e programação: SADDAN_NAZIK
+- Jogo original: SEGA / Sonic Team
+- Desenvolvido com apoio do Claude (Anthropic)
+
+Sonic the Hedgehog é marca da SEGA. Este é um projeto de fã, sem fins
+lucrativos e sem afiliação com a SEGA.
